@@ -1,0 +1,272 @@
+{
+  "n_users": 90000,
+  "plan": {
+    "baseline": 0.04,
+    "mde_relative": 0.1,
+    "n_per_arm": 39473,
+    "looks": 3,
+    "obf_z": [
+      3.464,
+      2.449,
+      2.0
+    ],
+    "obf_alpha": [
+      0.0005320486793591916,
+      0.014306491610849747,
+      0.045501624810894814
+    ]
+  },
+  "srm": {
+    "n_control": 44779,
+    "n_treatment": 45221,
+    "expected_share": 0.5,
+    "observed_share": 0.5024555555555555,
+    "p_value": 0.14066117679200674,
+    "has_mismatch": false
+  },
+  "conversion": {
+    "metric": "conversion",
+    "control": 0.04010808637977623,
+    "treatment": 0.04338692200526304,
+    "diff": 0.003278835625486809,
+    "ci_low": 0.0006656957482922641,
+    "ci_high": 0.005891975502681354,
+    "p_value": 0.013943044887237388,
+    "lift": 0.08174998912788074,
+    "lift_ci": [
+      0.016597544494865977,
+      0.1469024337608955
+    ]
+  },
+  "achieved_mde": 0.09361943443913245,
+  "looks": [
+    {
+      "look": 1,
+      "day": 7,
+      "p_value": 0.005273289023102832,
+      "z": 2.7899822661101306,
+      "z_boundary": 3.464,
+      "stop": false
+    },
+    {
+      "look": 2,
+      "day": 14,
+      "p_value": 0.003094067066820518,
+      "z": 2.9592018441275862,
+      "z_boundary": 2.449,
+      "stop": true
+    },
+    {
+      "look": 3,
+      "day": 21,
+      "p_value": 0.013943044887237388,
+      "z": 2.4592636023644405,
+      "z_boundary": 2.0,
+      "stop": true
+    }
+  ],
+  "first_naive_win_day": 1,
+  "naive_p_below_alpha_days": 21,
+  "peeking": {
+    "looks": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      10,
+      14,
+      21
+    ],
+    "naive_fpr": [
+      0.0488,
+      0.08346,
+      0.109,
+      0.14062,
+      0.16566,
+      0.19132,
+      0.22,
+      0.25342
+    ],
+    "obf_fpr": [
+      0.0483,
+      0.05018,
+      0.0502,
+      0.0486,
+      0.05074,
+      0.04948,
+      0.04858,
+      0.04936
+    ]
+  },
+  "revenue_raw": {
+    "metric": "revenue_per_user",
+    "control": 7.67829093994953,
+    "treatment": 8.053194091240796,
+    "diff": 0.3749031512912655,
+    "ci_low": -0.3014425519772953,
+    "ci_high": 1.0512488545598262,
+    "p_value": 0.27728889650137833
+  },
+  "revenue_cuped": {
+    "metric": "revenue_per_user (CUPED)",
+    "control": 7.61440149054273,
+    "treatment": 8.116459071117115,
+    "diff": 0.5020575805743848,
+    "ci_low": -0.11247639946099297,
+    "ci_high": 1.1165915606097625,
+    "p_value": 0.10932309479675338
+  },
+  "revenue_bootstrap_ci": [
+    -0.2676917087811123,
+    1.0105236472084944
+  ],
+  "cuped_theta": 0.14664919282890962,
+  "cuped_correlation": 0.41780110181203683,
+  "cuped_variance_reduction": 0.17442918286060605,
+  "aov": {
+    "metric": "aov",
+    "control": 191.43997216035632,
+    "treatment": 185.6133995922528,
+    "diff": -5.826572568103529,
+    "ci_low": -16.971707011202597,
+    "ci_high": 5.318561874995538,
+    "p_value": 0.3054362445600661
+  },
+  "segments": [
+    {
+      "segment": "device",
+      "level": "desktop",
+      "n_control": 16956,
+      "n_treatment": 17025,
+      "cr_control": 0.04334748761500354,
+      "cr_treatment": 0.044405286343612335,
+      "lift": 0.02440276903713029,
+      "lift_ci_low": -0.07607336232506003,
+      "lift_ci_high": 0.12487890039932059,
+      "p_value": 0.6340698861483837,
+      "p_holm": 1.0,
+      "p_bh": 0.6340698861483837
+    },
+    {
+      "segment": "device",
+      "level": "mobile",
+      "n_control": 27823,
+      "n_treatment": 28196,
+      "cr_control": 0.03813391798152608,
+      "cr_treatment": 0.0427720244006242,
+      "lift": 0.12162680009290008,
+      "lift_ci_low": 0.03607927517270915,
+      "lift_ci_high": 0.20717432501309102,
+      "p_value": 0.005346863538731685,
+      "p_holm": 0.04812177184858516,
+      "p_bh": 0.04812177184858516
+    },
+    {
+      "segment": "user_type",
+      "level": "new",
+      "n_control": 24530,
+      "n_treatment": 24823,
+      "cr_control": 0.029637178964533224,
+      "cr_treatment": 0.03319502074688797,
+      "lift": 0.12004657348165315,
+      "lift_ci_low": 0.01621160796053665,
+      "lift_ci_high": 0.22388153900276964,
+      "p_value": 0.023505582229753946,
+      "p_holm": 0.18804465783803156,
+      "p_bh": 0.10577512003389276
+    },
+    {
+      "segment": "user_type",
+      "level": "returning",
+      "n_control": 20249,
+      "n_treatment": 20398,
+      "cr_control": 0.052792730505210134,
+      "cr_treatment": 0.05578978331208942,
+      "lift": 0.05677017987511567,
+      "lift_ci_low": -0.02667592557690764,
+      "lift_ci_high": 0.14021628532713898,
+      "p_value": 0.18244999821496022,
+      "p_holm": 0.9122499910748011,
+      "p_bh": 0.3284099967869284
+    },
+    {
+      "segment": "country",
+      "level": "AM",
+      "n_control": 15644,
+      "n_treatment": 15889,
+      "cr_control": 0.039951419074405525,
+      "cr_treatment": 0.041538171061740826,
+      "lift": 0.03971703694379752,
+      "lift_ci_low": -0.06951361726879056,
+      "lift_ci_high": 0.1489476911563856,
+      "p_value": 0.4761256401703906,
+      "p_holm": 1.0,
+      "p_bh": 0.5356413451916895
+    },
+    {
+      "segment": "country",
+      "level": "DE",
+      "n_control": 9041,
+      "n_treatment": 9030,
+      "cr_control": 0.04247317774582458,
+      "cr_treatment": 0.045182724252491695,
+      "lift": 0.06379429678848285,
+      "lift_ci_low": -0.07674905700146806,
+      "lift_ci_high": 0.20433765057843373,
+      "p_value": 0.37365524010297957,
+      "p_holm": 1.0,
+      "p_bh": 0.5254243939855364
+    },
+    {
+      "segment": "country",
+      "level": "GB",
+      "n_control": 5356,
+      "n_treatment": 5411,
+      "cr_control": 0.038461538461538464,
+      "cr_treatment": 0.045647754574015896,
+      "lift": 0.18684161892441323,
+      "lift_ci_low": -0.010231253329762009,
+      "lift_ci_high": 0.38391449117858845,
+      "p_value": 0.0632916201827012,
+      "p_holm": 0.4430413412789084,
+      "p_bh": 0.1898748605481036
+    },
+    {
+      "segment": "country",
+      "level": "GE",
+      "n_control": 6653,
+      "n_treatment": 6711,
+      "cr_control": 0.03832857357583045,
+      "cr_treatment": 0.044106690508120994,
+      "lift": 0.15075220372756465,
+      "lift_ci_low": -0.0250740475835926,
+      "lift_ci_high": 0.3265784550387219,
+      "p_value": 0.09299762662975755,
+      "p_holm": 0.5579857597785454,
+      "p_bh": 0.2092446599169545
+    },
+    {
+      "segment": "country",
+      "level": "US",
+      "n_control": 8085,
+      "n_treatment": 8180,
+      "cr_control": 0.040321583178726035,
+      "cr_treatment": 0.04290953545232274,
+      "lift": 0.06418280408597964,
+      "lift_ci_low": -0.08803721963463897,
+      "lift_ci_high": 0.21640282780659822,
+      "p_value": 0.40866341754430613,
+      "p_holm": 1.0,
+      "p_bh": 0.5254243939855364
+    }
+  ],
+  "p_interaction_device": 0.19720884806181604,
+  "figures": {
+    "power": "figures/power_curve.png",
+    "peeking": "figures/peeking_false_positives.png",
+    "pvalue": "figures/cumulative_pvalue.png",
+    "cuped": "figures/cuped_revenue_ci.png",
+    "segments": "figures/segment_lift.png"
+  }
+}
