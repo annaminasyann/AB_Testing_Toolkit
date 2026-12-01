@@ -9,7 +9,7 @@ description = "Planning and analysing A/B tests: power, SRM, CUPED, sequential l
 readme = "README.md"
 license = "MIT"
 authors = [{ name = "Anna Minasyan" }]
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 dependencies = [
     "numpy==2.5.3",
     "pandas==3.0.5",
